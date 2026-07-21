@@ -1,0 +1,10 @@
+# --- macOSが自動生成するファイル ---
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# --- エディタの一時ファイル ---
+*~
+*.swp
+*.swo
