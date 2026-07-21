@@ -1,0 +1,6 @@
+# 改行コードは全てLFに統一する
+# (シェルスクリプトはCRLFだとshebang行の解釈に失敗して動かないため、
+#  Windows環境でcloneしても自動変換されないよう明示的に固定する)
+* text=auto eol=lf
+*.sh text eol=lf
+*.md text eol=lf

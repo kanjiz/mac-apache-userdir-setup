@@ -1,0 +1,21 @@
+# EditorConfig (https://editorconfig.org)
+root = true
+
+# 全ファイル共通
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# シェルスクリプト
+[*.sh]
+indent_style = space
+indent_size = 4
+
+# Markdown
+# ※行末スペース2つが強制改行の記法なので、行末スペースの削除は無効にする
+[*.md]
+indent_style = space
+indent_size = 2
+trim_trailing_whitespace = false
